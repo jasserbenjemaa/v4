@@ -135,32 +135,28 @@ const About = () => {
         <StyledText>
           <div>
             <p>
-              Hello! My name is Jasser and I enjoy creating things that live on the internet. My
-              interest in web development started back in 2012 when I decided to try editing custom
-              Tumblr themes — turns out hacking together a custom reblog button taught me a lot
-              about HTML &amp; CSS!
+              Hello! I'm Jasser, a software craftsman who enjoys building things for the web,
+              exploring AI, and turning everyday problems into coding projects. I love learning how
+              things work under the hood and sharing what I discover along the way.
             </p>
 
             <p>
-              Fast-forward to today, and I’ve had the privilege of working at{' '}
-              <a href="https://us.mullenlowe.com/">an advertising agency</a>,{' '}
-              <a href="https://starry.com/">a start-up</a>,{' '}
-              <a href="https://www.apple.com/">a huge corporation</a>, and{' '}
-              <a href="https://scout.camd.northeastern.edu/">a student-led design studio</a>. My
-              main focus these days is building accessible, inclusive products and digital
-              experiences at <a href="https://upstatement.com/">Upstatement</a> for a variety of
-              clients.
+              <p>
+                Fast-forward to today, I've had the opportunity to gain hands-on experience as an
+                intern at <a href="https://sqoin.us/">a start-up</a> and{' '}
+                <a href="https://www.capgemini.com/">a global corporation</a>. These days, I'm
+                experimenting with new technologies and building projects that solve everyday
+                problems{' '}
+              </p>
             </p>
 
             <p>
-              I also recently{' '}
-              <a href="https://www.newline.co/courses/build-a-spotify-connected-app">
-                launched a course
+              I also recently started a{' '}
+              <a href="YOUR_YOUTUBE_CHANNEL_URL" target="_blank" rel="noreferrer">
+                YouTube channel
               </a>{' '}
-              that covers everything you need to build a web app with the Spotify API using Node
-              &amp; React.
+              where I share what I learn, teach concepts I've understood .
             </p>
-
             <p>Here are a few technologies I’ve been working with recently:</p>
           </div>
 
