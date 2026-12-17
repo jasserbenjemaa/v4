@@ -3,7 +3,7 @@ date: '3'
 title: 'Internal Tracking Application'
 cover: './demo.png'
 github: 'https://github.com/jasserbenjemaa/Internal_Tracking_Application'
-external: 'https://project-management-4fsmh2f2i-jasserbenjemaas-projects.vercel.app/'
+external: 'https://project-management-navy-ten.vercel.app/sign-in?callbackUrl=%2F'
 tech:
   - Next.js
   - Shadcn
