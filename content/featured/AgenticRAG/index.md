@@ -1,15 +1,16 @@
 ---
 date: '1'
-title: 'Spotify Profile'
+title: 'arXiv Paper Curator'
 cover: './demo.png'
-github: 'https://github.com/bchiang7/spotify-profile'
-external: 'https://spotify-profile.herokuapp.com/'
+github: 'https://github.com/jasserbenjemaa/agentic-rag'
+external: ''
 tech:
-  - React
-  - Styled Components
-  - Express
-  - Spotify API
-  - Heroku
+  - Python
+  - LangGraph
+  - FastAPI
+  - PostgreSQL
+  - OpenSearch
+  - Docker
 ---
 
-An automated platform that scans PFE opportunity documents, extracts project information, and helps users select suitable opportunities. It then generates tailored CVs and motivation letters and automatically sends applications to the selected companies.
+An agentic RAG system that collects AI research papers, parses PDFs, and indexes their content for hybrid search. It uses LangGraph, Jina embeddings, PostgreSQL, OpenSearch, Ollama, Redis, and Langfuse to rewrite weak queries and provide source-grounded answers through FastAPI, Gradio, and Telegram interfaces.
