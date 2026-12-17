@@ -151,11 +151,8 @@ const About = () => {
             </p>
 
             <p>
-              I also recently started a{' '}
-              <a href="YOUR_YOUTUBE_CHANNEL_URL" target="_blank" rel="noreferrer">
-                YouTube channel
-              </a>{' '}
-              where I share what I learn, teach concepts I've understood .
+              I also recently started a <a href="/blog">blog</a> where I share what I learn, teach
+              concepts I've understood.
             </p>
             <p>Here are a few technologies I’ve been working with recently:</p>
           </div>
